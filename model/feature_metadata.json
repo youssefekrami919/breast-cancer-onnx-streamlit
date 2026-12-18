@@ -1,0 +1,286 @@
+{
+  "model_type": "LogisticRegression (ONNX)",
+  "test_accuracy": 0.9561,
+  "target_names": {
+    "0": "Malignant",
+    "1": "Benign"
+  },
+  "features": [
+    {
+      "name": "mean radius",
+      "min": 6.981,
+      "max": 28.11,
+      "median": 13.37,
+      "step": 0.21129
+    },
+    {
+      "name": "mean texture",
+      "min": 9.71,
+      "max": 39.28,
+      "median": 18.84,
+      "step": 0.2957
+    },
+    {
+      "name": "mean perimeter",
+      "min": 43.79,
+      "max": 188.5,
+      "median": 86.24,
+      "step": 1.4471
+    },
+    {
+      "name": "mean area",
+      "min": 143.5,
+      "max": 2501.0,
+      "median": 551.1,
+      "step": 23.575
+    },
+    {
+      "name": "mean smoothness",
+      "min": 0.05263,
+      "max": 0.1634,
+      "median": 0.09587,
+      "step": 0.001108
+    },
+    {
+      "name": "mean compactness",
+      "min": 0.01938,
+      "max": 0.3454,
+      "median": 0.09263,
+      "step": 0.00326
+    },
+    {
+      "name": "mean concavity",
+      "min": 0.0,
+      "max": 0.4268,
+      "median": 0.06154,
+      "step": 0.004268
+    },
+    {
+      "name": "mean concave points",
+      "min": 0.0,
+      "max": 0.2012,
+      "median": 0.0335,
+      "step": 0.002012
+    },
+    {
+      "name": "mean symmetry",
+      "min": 0.106,
+      "max": 0.304,
+      "median": 0.1792,
+      "step": 0.00198
+    },
+    {
+      "name": "mean fractal dimension",
+      "min": 0.04996,
+      "max": 0.09744,
+      "median": 0.06154,
+      "step": 0.000475
+    },
+    {
+      "name": "radius error",
+      "min": 0.1115,
+      "max": 2.873,
+      "median": 0.3242,
+      "step": 0.027615
+    },
+    {
+      "name": "texture error",
+      "min": 0.3602,
+      "max": 4.885,
+      "median": 1.108,
+      "step": 0.045248
+    },
+    {
+      "name": "perimeter error",
+      "min": 0.757,
+      "max": 21.98,
+      "median": 2.287,
+      "step": 0.21223
+    },
+    {
+      "name": "area error",
+      "min": 6.802,
+      "max": 542.2,
+      "median": 24.53,
+      "step": 5.35398
+    },
+    {
+      "name": "smoothness error",
+      "min": 0.001713,
+      "max": 0.03113,
+      "median": 0.00638,
+      "step": 0.000294
+    },
+    {
+      "name": "compactness error",
+      "min": 0.002252,
+      "max": 0.1354,
+      "median": 0.02045,
+      "step": 0.001331
+    },
+    {
+      "name": "concavity error",
+      "min": 0.0,
+      "max": 0.396,
+      "median": 0.02589,
+      "step": 0.00396
+    },
+    {
+      "name": "concave points error",
+      "min": 0.0,
+      "max": 0.05279,
+      "median": 0.01093,
+      "step": 0.000528
+    },
+    {
+      "name": "symmetry error",
+      "min": 0.007882,
+      "max": 0.07895,
+      "median": 0.01873,
+      "step": 0.000711
+    },
+    {
+      "name": "fractal dimension error",
+      "min": 0.000895,
+      "max": 0.02984,
+      "median": 0.003187,
+      "step": 0.000289
+    },
+    {
+      "name": "worst radius",
+      "min": 7.93,
+      "max": 36.04,
+      "median": 14.97,
+      "step": 0.2811
+    },
+    {
+      "name": "worst texture",
+      "min": 12.02,
+      "max": 49.54,
+      "median": 25.41,
+      "step": 0.3752
+    },
+    {
+      "name": "worst perimeter",
+      "min": 50.41,
+      "max": 251.2,
+      "median": 97.66,
+      "step": 2.0079
+    },
+    {
+      "name": "worst area",
+      "min": 185.2,
+      "max": 4254.0,
+      "median": 686.5,
+      "step": 40.688
+    },
+    {
+      "name": "worst smoothness",
+      "min": 0.07117,
+      "max": 0.2226,
+      "median": 0.1313,
+      "step": 0.001514
+    },
+    {
+      "name": "worst compactness",
+      "min": 0.02729,
+      "max": 1.058,
+      "median": 0.2119,
+      "step": 0.010307
+    },
+    {
+      "name": "worst concavity",
+      "min": 0.0,
+      "max": 1.252,
+      "median": 0.2267,
+      "step": 0.01252
+    },
+    {
+      "name": "worst concave points",
+      "min": 0.0,
+      "max": 0.291,
+      "median": 0.09993,
+      "step": 0.00291
+    },
+    {
+      "name": "worst symmetry",
+      "min": 0.1565,
+      "max": 0.6638,
+      "median": 0.2822,
+      "step": 0.005073
+    },
+    {
+      "name": "worst fractal dimension",
+      "min": 0.05504,
+      "max": 0.2075,
+      "median": 0.08004,
+      "step": 0.001525
+    }
+  ],
+  "samples": {
+    "malignant": [
+      18.940001,
+      21.309999,
+      123.599998,
+      1130.0,
+      0.09009,
+      0.1029,
+      0.108,
+      0.07951,
+      0.1582,
+      0.05461,
+      0.7888,
+      0.7975,
+      5.486,
+      96.050003,
+      0.004444,
+      0.01652,
+      0.02269,
+      0.0137,
+      0.01386,
+      0.001698,
+      24.860001,
+      26.58,
+      165.899994,
+      1866.0,
+      0.1193,
+      0.2336,
+      0.2687,
+      0.1789,
+      0.2551,
+      0.06589
+    ],
+    "benign": [
+      12.47,
+      18.6,
+      81.089996,
+      481.899994,
+      0.09965,
+      0.1058,
+      0.08005,
+      0.03821,
+      0.1925,
+      0.06373,
+      0.3961,
+      1.044,
+      2.497,
+      30.290001,
+      0.006953,
+      0.01911,
+      0.02701,
+      0.01037,
+      0.01782,
+      0.003586,
+      14.97,
+      24.639999,
+      96.050003,
+      677.900024,
+      0.1426,
+      0.2378,
+      0.2671,
+      0.1015,
+      0.3014,
+      0.0875
+    ]
+  }
+}
